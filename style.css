@@ -1,0 +1,225 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lab(100% 0.201 -0.01);
+    border: 5px solid;
+    border-color: black;
+    overflow-x: hidden;
+}
+nav{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 50px;
+text-decoration: none;
+width: 90%;
+}
+
+.hero {
+padding: 50px;
+display: flex;
+position: relative;
+height:86.5vh;
+overflow: hidden;
+}
+.hero h1 {
+    font-size: 70px;
+    font-weight: bold;
+}
+button{
+    padding: 10px 15px;
+    border-radius: 25px;
+    background-color: rgb(176, 176, 158);
+    cursor: progress;
+}
+ button:hover{ 
+     background-color: chartreuse; 
+}
+.pen{
+    text-align: right;
+    background-size: 20px;
+    flex: 10;
+    display: flex;
+    justify-content: flex-end;
+}
+.nav-links {
+    display: flex;
+    gap: 70px;
+    align-items: center;
+    
+}
+.nav-links a{
+    text-decoration: none;
+    color: black;
+}
+.pen img{
+    max-width: 450px;
+    width: 100%;
+    height: auto;
+}
+.book p{
+     width: 500px; 
+     line-height: 30px;
+     
+}
+.book a{
+    position: absolute;
+    text-decoration: none;
+    color: rgb(206, 10, 10);
+    padding: 160px 18px 10px 8px;
+   
+}
+.book a button{
+    background-color:rgb(189, 4, 246) ;
+    border-color: rgb(8, 28, 207);
+
+}
+.book a button:hover{
+    background-color: aqua;
+}
+.song a{
+    text-decoration: none;
+    color: rgb(223, 9, 227);
+    position: absolute;
+    padding: 480px 50px 10px 600px;
+    margin-right: 400px;
+    
+}
+.song a button{
+    
+    background-color: aqua;
+     cursor: pointer;
+}
+.song a button:hover{
+    background-color: rgb(0, 255, 47);
+}
+.book h1 span{
+    font-style: italic;
+}
+.section {
+    display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 50px;
+text-decoration: none;
+width: 90%;;
+z-index: 1;
+}
+.hello{
+    display: block;
+    clear: both;
+    position: relative;
+    width: 100%;
+    height: 660px;
+    background-color: rgb(152, 128, 106);
+    padding: 60px 20px;
+    border: 5px solid black;
+    margin-top: 0;
+    padding-top: 50px;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar a{
+  text-decoration: none;
+  color: black;
+}
+.key{
+    display: flex;
+   
+    align-items: center;
+    justify-content: space-between;
+    margin: 60px 180px 10px 180px; 
+    font-size: 60px;
+    font-weight: bold;
+    
+}
+
+.box4{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+     margin: 0px 180px 0px 180px;
+     font-size: 10px;
+     color: rgb(124, 123, 123);
+    font-style: italic;
+}
+.box5{
+    display: flex;
+   margin-top: 100px;
+   font-size: 25px;
+}
+.box6{
+    font-style:italic;
+    font-size: 25px;
+    font-weight:100;
+    color: rgb(78, 77, 77);
+}
+.box6 button{
+    background-color: white;
+    border-color: rgb(30, 5, 255) ;
+}
+.box6 button:hover{
+    background-color: aqua;
+}
+.box7 img{
+    height: auto;
+    display: flex;
+    
+    width: 350px;
+    margin: -300px 150px 600px 850px;
+}
+
+.box7 {
+    text-align: right;
+    flex: 10px;
+    display: flex;
+    justify-content: flex-end;
+    background-size: 20px;
+    margin-top: 0px;
+    
+}
+.bubbles{
+    position: fixed;
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-around;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+.bubbles span{
+    position: relative;
+    width: 10px;
+    height: 30px;
+    background: rgba(231, 244, 237, 0.4);
+    border-radius: 50%;
+    box-shadow: 
+    0 0 0 5px rgba(211, 134, 120, 0.256),
+    0 0 20px rgba(238, 234, 23, 0.726),
+    0 0 40px rgba(238, 211, 2, 0.5);
+
+    animation: animate 15s linear infinite;
+    animation-duration: calc(90s / var(--i));
+}
+@keyframes animate{
+    0%{
+        transform: translateY(130vh) scale(1);
+        opacity: 0;
+    }
+    30%{
+        opacity: 1;
+    }
+    100%{
+        transform: translateY(-200vh) scale(1);
+        opacity: 0;
+    }
+}
